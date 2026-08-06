@@ -86,34 +86,38 @@ Deleted file using rm
 
 Command  ...................................  Description
 
-pwd                   Show current directory
+pwd      ...................................  Show current directory
 
-mkdir               	Create directory
+mkdir    ................................... 	Create directory
 
-rm -r	                Remove directory
+rm -r	   ...................................  Remove directory
 
-touch	                Create empty file
+touch	   ...................................  Create empty file
 
-echo	                Add content to file
+echo	   ...................................  Add content to file
 
-head	                Show top lines
+head	   ...................................  Show top lines
 
-tail	                Show bottom lines
+tail	   ...................................  Show bottom lines
 
-sed	                  Stream editor for text
+sed	     ...................................  Stream editor for text
 
-ls	                  List directory content
+ls	     ...................................  List directory content
 
-find	                Search files/directories
+find	   ...................................  Search files/directories
 
-cp	                  Copy files
+cp	     ...................................  Copy files
 
-mv	                  Move/Rename files
+mv	     ...................................  Move/Rename files
 
 
 <img width="1919" height="898" alt="Screenshot 2026-08-07 003930" src="https://github.com/user-attachments/assets/007a6978-9749-44a0-973b-7d6c842622a8" />
 
+
+
 <img width="1894" height="950" alt="Screenshot 2026-08-07 004000" src="https://github.com/user-attachments/assets/23de96be-4949-4268-9814-b2d60c84405a" />
+
+
 
 <img width="1918" height="197" alt="Screenshot 2026-08-07 004028" src="https://github.com/user-attachments/assets/a691fcc2-fe99-45e6-967f-7ab2ff42701f" />
 
