@@ -84,7 +84,7 @@ Deleted file using rm
 
 🛠️ Commands Used
 
-Command                                            Description
+Command  ...................................  Description
 
 pwd                   Show current directory
 
