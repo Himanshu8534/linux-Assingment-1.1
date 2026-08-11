@@ -34,19 +34,19 @@ Created nested directories using single command:
 
 Deleted directory dir3
 
-2️⃣ File Operations
+## 2. File Operations
 
-Created empty file using touch
+- Created empty file using touch
 
-Added content using echo
+- Added content using echo
 
-Appended content without overwriting
+- Appended content without overwriting
 
-Created another file with predefined content
+- Created another file with predefined content
 
-Inserted content at the beginning of file without using editor
+- Inserted content at the beginning of file without using editor
 
-Added multiple lines to file
+- Added multiple lines to file
 
 3️⃣ File Content Viewing
 
